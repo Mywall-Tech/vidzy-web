@@ -598,27 +598,6 @@ background: #fff;
     margin: 2px 0 0;
     line-height: 1.3;
 }
-        /* ---------- Cost to collaborate (lead CTA, prices blurred) ---------- */
-        .collab-cost-card { grid-column: 1/-1; background: #fdeef1; border: 1px solid #f7c9d4; border-radius: var(--radius-md); padding: 14px 16px; }
-        .collab-cost-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
-        .collab-cost-heading { display: flex; flex-direction: column; gap: 2px; }
-        .collab-cost-title { margin: 0 !important; font-size: 15px !important; font-weight: 700; color: #b3123a; }
-        .collab-cost-sub { font-size: 11px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--gray-500); }
-        .collab-cost-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
-        .collab-cost-item { display: flex; flex-direction: column; gap: 2px; background: #fff; border: 1px solid #f7c9d4; border-radius: var(--radius-sm); padding: 8px; min-width: 0; }
-        .collab-cost-item .label { display: block; font-size: 12px; font-weight: 600; color: var(--gray-500); }
-        .collab-cost-item .sublabel { font-size: 10.5px; color: var(--gray-500); opacity: .8; }
-        .collab-cost-item .price { display: block; margin-top: 2px; font-size: 11px; font-weight: 800; color: var(--ink); }
-        .collab-cost-item .price-skeleton { display: block; margin-top: 6px; height: 16px; width: 68%; border-radius: 5px; background: #d4d4d4; user-select: none; pointer-events: none; filter: blur(4px); opacity: .75; pointer-events: none; user-select: none; max-height: 40px; overflow: hidden; }
-        .collab-cost-item .quote-badge { align-self: flex-start; margin-top: 2px; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--gray-100); color: var(--gray-500); }
-        .collab-cost-item .quote-badge.badge-verified { background: #e8f7f0; color: #14915f; }
-        .collab-cost-item .quote-badge.badge-range { background: #fdf4e3; color: #b7791f; }
-        .collab-cost-btn { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; white-space: nowrap; text-align: center; background: var(--ink); color: #fff !important; font-weight: 700; font-size: 13px; padding: 7px 14px; border-radius: 999px; text-decoration: none !important; transition: background-color .15s ease; }
-        .collab-cost-btn:hover { background: #2a2a2a; }
-        @media (max-width: 640px) {
-            .collab-cost-card { padding: 12px; }
-            .collab-cost-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-        }
         .stat-card.locked { position: relative; overflow: hidden; }
         .stat-card.locked .stat-content { filter: blur(4px); opacity: .75; user-select: none; pointer-events: none; max-height: 40px; overflow: hidden; }
         /* No lock icon: the blurred card just shows a "Start a Free Trial to
@@ -782,7 +761,7 @@ background: #fff;
   },
   "headline": "Top Food Blogger UGC Creators in Delhi on Instagram",
   "description": "Explore the list of top 20 Food Blogger UGC creators in Delhi on Instagram, ranked based on follower count, audience demographics, engagement rate, average likes, brand collaboration history, content quality, and etc.",
-  "image": "https://www.vidzy.in/assets/images/blog/top-food-blogger-ugc-creators-in-delhi/h1.webp",
+  "image": "https://www.vidzy.in/assets/images/blog/top-food-blogger-ugc-creators-in-delhi/thumb.webp",
   "author": {
     "@type": "Organization",
     "name": "Vidzy"
@@ -854,7 +833,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </div>
         <div class="col-lg-6">
-          <img src="../assets/images/blog/top-food-blogger-ugc-creators-in-delhi/h1.webp" class="img-fluid" alt="Top Food Blogger UGC Creators in Delhi on Instagram">
+          <img src="../assets/images/blog/top-food-blogger-ugc-creators-in-delhi/thumb.webp" class="img-fluid" alt="Top Food Blogger UGC Creators in Delhi on Instagram">
         </div>
       </div>
     </div>
@@ -975,23 +954,6 @@ Follow us @t...</span>
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">142.5k</span>
@@ -1183,23 +1145,6 @@ Orde...</span>
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">133.2k</span>
@@ -1399,23 +1344,6 @@ Their Spectacular Wedding Package for 200 guests with 10 rooms – all-inclusive
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">55.6k</span>
@@ -1583,23 +1511,6 @@ Place : Cakewala, Jayanagar
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">3.6k</span>
@@ -1696,23 +1607,6 @@ Featured in this video, VLCC Pro Radiance Brightening F...</span>
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">13.3k</span>
@@ -1850,23 +1744,6 @@ Bustier Shaping Jumper @theactivestoryclothing
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">35.9k</span>
@@ -2057,23 +1934,6 @@ Hurry, before it’s too late!
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">31.0k</span>
@@ -2273,23 +2133,6 @@ Hurry, before it’s too late!
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">11.1k</span>
@@ -2468,23 +2311,6 @@ I kicked things off with an irresistible pizza-and-fries combo to fuel the...</s
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">81.5k</span>
@@ -2627,23 +2453,6 @@ Oat pancakes are my go to breakfast these days and with @gooat.co it’s even si
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">38.1k</span>
@@ -2813,23 +2622,6 @@ Oat pancakes are my go to breakfast these days and with @gooat.co it’s even si
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">11.3k</span>
@@ -2924,23 +2716,6 @@ Oat pancakes are my go to breakfast these days and with @gooat.co it’s even si
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">21.3k</span>
@@ -3069,23 +2844,6 @@ Jewellery @dhawan_jewellery_wholesaler
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">2.7k</span>
@@ -3192,23 +2950,6 @@ Jewellery @dhawan_jewellery_wholesaler
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">1.6k</span>
@@ -3316,23 +3057,6 @@ Jewellery @dhawan_jewellery_wholesaler
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">3.6k</span>
@@ -3427,23 +3151,6 @@ Jewellery @dhawan_jewellery_wholesaler
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">1.1k</span>
@@ -3583,23 +3290,6 @@ I asked for something comfortable yet straight out of a fairytale and that’s e
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">1.5k</span>
@@ -3706,23 +3396,6 @@ I asked for something comfortable yet straight out of a fairytale and that’s e
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">1.6k</span>
@@ -3808,23 +3481,6 @@ I asked for something comfortable yet straight out of a fairytale and that’s e
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">1.9k</span>
@@ -3962,23 +3618,6 @@ Bakery, food, events, influencer event, creator event, food blogging, creator, b
 
                     <div class="stats-grid">
 
-                        <div class="stat-card collab-cost-card">
-                            <div class="collab-cost-head">
-                                <div class="collab-cost-heading">
-                                    <p class="collab-cost-title">Cost to collaborate</p>
-                                    <span class="collab-cost-sub">INR &middot; per deliverable &middot; excl. GST</span>
-                                </div>
-                                <a href="#" class="collab-cost-btn">
-                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                                        <rect x="4" y="11" width="16" height="9" rx="2"></rect>
-                                        <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
-                                    </svg>
-                                    Unlock rates
-                                </a>
-                            </div>
-                            <div class="collab-cost-grid"><div class="collab-cost-item"><span class="label">Reel</span><span class="sublabel">Up to 60s</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Stories</span><span class="sublabel">3 frames</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-verified">Verified</span></div><div class="collab-cost-item"><span class="label">Post</span><span class="sublabel">Static / carousel</span><span class="price-skeleton" aria-hidden="true"></span><span class="quote-badge badge-range">Range</span></div><div class="collab-cost-item"><span class="label">Ad rights</span><span class="sublabel">30 days</span><span class="price" aria-hidden="true">Quote required</span><span class="quote-badge">Quote required</span></div>
-                            </div>
-                        </div>
                         <div class="stat-card stat-sm">
                             <span class="label">Followers / Subscribers</span>
                             <span class="value">7.2k</span>
