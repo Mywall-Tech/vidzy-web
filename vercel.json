@@ -1,3 +1,15 @@
 {
-  "redirects": []
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "vidzy.in"
+        }
+      ],
+      "destination": "https://www.vidzy.in/:path*",
+      "permanent": true
+    }
+  ]
 }
