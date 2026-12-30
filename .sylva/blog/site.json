@@ -1,0 +1,21 @@
+{
+  "url": "https://vidzy.in/blog/{{slug}}.html",
+  "file": "blog/{{slug}}.html",
+  "classes": {},
+  "tableWrapper": "",
+  "sections": [
+    "section-1.html"
+  ],
+  "lists": [
+    {
+      "file": "sitemap.xml",
+      "piece": "list-1.html",
+      "after": "    <loc>https://www.vidzy.in/cancellation-and-refund-policy.html</loc>\n    <lastmod>2026-03-05</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n"
+    },
+    {
+      "file": "blog.html",
+      "piece": "list-2.html",
+      "after": "          <h1 class=\"block-title mb-5\"> Blogs </h1>\n        </div>\n"
+    }
+  ]
+}
